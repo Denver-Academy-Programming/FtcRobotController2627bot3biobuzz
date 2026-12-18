@@ -14,7 +14,7 @@ connect:
 /opt/homebrew/bin/adb disconnect
 /opt/homebrew/bin/adb connect 192.168.43.1:5555
 /opt/homebrew/bin/adb devices      <- must say "device", not "offline"
-
+    
 upload:  
 
 export JAVA_HOME=$(/usr/libexec/java_home -v 17)
